@@ -6,9 +6,9 @@
 #   uv pip compile --generate-hashes --universal --python-version 3.11 \
 #     requirements/ci/base-python-ci.in -o requirements/ci/base-python-ci.txt
 cryptography==50.0.2
-huggingface-hub==2.4.0
+huggingface-hub==2.5.0
 jsonschema==4.26.0
-pyyaml==6.0.3
+pyyaml==6.0.4
 pytest
 ruff
 setuptools>=77
