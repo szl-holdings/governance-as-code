@@ -1,0 +1,24 @@
+# gitleaks ignore: known false positives in demo/receipt fixture JSON (generic-api-key, redacted).
+# Pre-existing on main (main gitleaks run 48282568888 also flags these). Estate precedent: lyte-services#131.
+# Regenerate from gitleaks-report.json artifact if new findings appear.
+189fe06bc46997be2af332881add0b1761d2c719:receipts/chain.jsonl:generic-api-key:1
+189fe06bc46997be2af332881add0b1761d2c719:receipts/chain.jsonl:generic-api-key:2
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:117
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:195
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:266
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:336
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:4
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:407
+189fe06bc46997be2af332881add0b1761d2c719:receipts/demo_bundle.json:generic-api-key:67
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:117
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:195
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:266
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:336
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:4
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:407
+47885d78029992ac08ef4b572521ebf020bdfdc2:data_room/05_Technology_and_Security/demo_bundle.json:generic-api-key:67
+797c6b35578f1d5223151f64f5e853b0228f81c8:demo_site/demo_bundle.json:generic-api-key:134
+797c6b35578f1d5223151f64f5e853b0228f81c8:receipts/chain.jsonl:generic-api-key:2
+797c6b35578f1d5223151f64f5e853b0228f81c8:receipts/demo_bundle.json:generic-api-key:134
+946e251a55728269f177842ad3864c564926f501:demo_site/szl/SOURCE.json:generic-api-key:26
+fabeffc0c4c13f575d8fe939a97fe8bc0dfc371e:demo_site/kanchay/SOURCE.json:generic-api-key:14
