@@ -21,6 +21,10 @@ Give away the format. Sell the control plane. This repo is the format.
 [Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub organization](https://github.com/szl-holdings)
 <!-- /szl:header -->
 
+## Scope and data boundary
+
+The repository implements governance receipts, gates, ledgers, audits, and demos. The excerpt does not state whether it is non-clinical or whether PHI or patient data are accepted; that scope is UNKNOWN. The estate audit is READ_ONLY over the 45-Space snapshot collected 2026-08-30 and does not re-read the Hub. Offline verification replays DSSE signatures and the receipt hash chain without network access.
+
 ## What enforces what
 
 | Layer | File | Law |
@@ -63,6 +67,14 @@ Credo coexistence (not a clone): [docs/CREDO_CONTROL_PLANE.md](docs/CREDO_CONTRO
 Lean discrete witness (Conjecture 1 untouched): [lutar-lean CredoVerdictWitness](https://github.com/szl-holdings/lutar-lean/blob/main/Showcase/Frontier/CredoVerdictWitness.lean).
 
 ## Run it
+
+## What this is NOT
+
+- Hash links and signatures do not prove evidence accuracy or scientific truth.
+- A valid signed receipt with missing evidence remains INCOMPLETE rather than PASS; only boolean true counts as evidence present.
+- Schema-invalid receipts return FAIL, including malformed nested objects and timestamps that violate ntp_synced: true.
+- LOCAL_ACK requires local fsync and does not establish remote durability.
+- Credo admission requires evidence_complete to be boolean True; other value types cannot authorize execution, and a prior hard denial remains denied.
 
 ```bash
 python3 -m pip install -r requirements.txt   # pinned runtime dependencies
